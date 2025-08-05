@@ -1,0 +1,14 @@
+# Nmap 7.97 scan initiated Tue Aug  5 11:04:54 2025 as: Nmap -sS -oN scan_results.txt 192.168.0.80
+Nmap scan report for 192.168.0.80
+Host is up (0.00087s latency).
+Not shown: 993 closed tcp ports (reset)
+PORT     STATE SERVICE
+135/tcp  open  msrpc
+139/tcp  open  netbios-ssn
+445/tcp  open  microsoft-ds
+1521/tcp open  oracle
+2179/tcp open  vmrdp
+8080/tcp open  http-proxy
+8090/tcp open  opsmessaging
+
+# Nmap done at Tue Aug  5 11:04:55 2025 -- 1 IP address (1 host up) scanned in 0.69 seconds
